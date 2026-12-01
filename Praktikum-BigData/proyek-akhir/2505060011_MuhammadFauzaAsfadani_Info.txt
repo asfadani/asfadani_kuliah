@@ -1,0 +1,4 @@
+NPM : 2505060011
+SEED : 60011
+VARIAN : 1
+Repository Github : https://github.com/asfadani/asfadani_kuliah.git
